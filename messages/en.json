@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "title": "Shoulder Blade Pain Guide"
+  },
+  "hero": {
+    "eyebrow": "You're not alone in this",
+    "title": "Shoulder blade pain —",
+    "highlight": "let's first check how serious it is",
+    "description": "80% of upper back pain can be treated at home. Spend 1 minute ruling out anything urgent, then follow a plan made for you.",
+    "cta": "Check Now →",
+    "stats": {
+      "pct": "80%",
+      "pctLabel": "of cases resolve at home",
+      "time": "1–2 weeks",
+      "timeLabel": "typical recovery time",
+      "exercises": "4 key",
+      "exercisesLabel": "exercises"
+    }
+  },
+  "emergency": {
+    "sectionLabel": "Step 1",
+    "title": "⚠️ First, rule out these warning signs",
+    "subtitle": "If you have any of the following right now, stop and seek emergency care immediately",
+    "urgent": {
+      "items": [
+        "Chest pressure, tightness, or heaviness",
+        "Shortness of breath or dizziness",
+        "Pain radiating to your left arm, jaw, or back of neck",
+        "Sweating, nausea, or a racing heart"
+      ]
+    },
+    "seeDoctor": {
+      "title": "See a doctor soon (non-emergency)",
+      "items": [
+        "Sudden, severe onset of pain",
+        "Numbness or weakness in your arms or hands",
+        "No improvement after 3–4 weeks of home care"
+      ]
+    },
+    "safe": "None of the above? Great — keep reading ↓",
+    "safeBtn": "Continue to Self-Diagnosis"
+  },
+  "diagnosis": {
+    "sectionLabel": "Step 2",
+    "title": "Which best describes your pain?",
+    "subtitle": "Tap the symptom that fits you most",
+    "cause": "Likely cause: ",
+    "symptoms": {
+      "muscle": {
+        "label": "Sore, stiff muscles with noticeable knots",
+        "cause": "Muscle strain & myofascial pain",
+        "detail": "Most common! Desk work, phone use, and stress all cause this. Fully treatable at home."
+      },
+      "posture": {
+        "label": "Worse after sitting, better after moving around",
+        "cause": "Chronic fatigue from poor posture",
+        "detail": "Posture corrections and stretching bring fast relief — often within days."
+      },
+      "radiating": {
+        "label": "Tingling, numbness, or pain down the arm",
+        "cause": "Possible nerve compression",
+        "detail": "Worth getting checked by a doctor first to rule out cervical issues, then follow up with rehab."
+      },
+      "internal": {
+        "label": "Chest discomfort or pain linked to eating",
+        "cause": "Possible referred pain from organs",
+        "detail": "May be related to acid reflux or other conditions. See a doctor before starting exercises."
+      }
+    }
+  },
+  "causes": {
+    "sectionLabel": "Understanding Why",
+    "title": "Why does shoulder blade pain happen?",
+    "muscle": {
+      "title": "💪 Muscle Strain & Myofascial Pain",
+      "desc": "The most common cause. Hours of desk work or phone use keep upper back muscles constantly tense, forming painful \"trigger points\" — spots that feel like tight knots."
+    },
+    "posture": {
+      "title": "🪑 Poor Posture",
+      "desc": "\"Forward head\" posture or rounded shoulders multiply stress on your cervical spine. For every inch your head tilts forward, your neck bears an extra 10 lbs of load."
+    },
+    "nerve": {
+      "title": "🦴 Nerve Compression / Spinal Issues",
+      "desc": "Herniated discs or bone spurs in the cervical spine can pinch nerves that radiate pain into the shoulder blade area — often accompanied by arm tingling."
+    },
+    "referred": {
+      "title": "🫀 Referred Pain from Organs (less common)",
+      "desc": "Acid reflux (GERD), gallbladder, or heart issues can sometimes cause referred back pain. If digestive symptoms are involved, see a doctor first."
+    }
+  },
+  "recovery": {
+    "sectionLabel": "Step 3",
+    "title": "4 Key Exercises to Recover at Home",
+    "subtitle": "Do them in order, 10–15 minutes a day. Most people feel significantly better within 1–2 weeks",
+    "squeeze": {
+      "title": "Shoulder Blade Squeezes",
+      "desc": "Sit tall and squeeze your shoulder blades down and together — imagine pinching a pencil between them. Hold 5–6 seconds, repeat 10 times.",
+      "tip": "2–3 sets per day",
+      "videoId": "_-NE094kBak",
+      "when": "Good for everyone — try doing this every hour at your desk"
+    },
+    "doorway": {
+      "title": "Doorway Chest Stretch",
+      "desc": "Stand in a doorway with forearms on the frame. Gently lean forward until you feel a stretch across your chest. This counteracts rounded shoulders.",
+      "tip": "Hold 30 sec, repeat 3 times",
+      "videoId": "5CdQrz-tfi4",
+      "when": "Especially helpful for rounded shoulders and desk workers"
+    },
+    "tennis": {
+      "title": "Tennis Ball Myofascial Release",
+      "desc": "Place a tennis ball between your back and a wall, targeting the muscle next to your shoulder blade. Find the sorest spot and hold gentle pressure for 30–60 seconds.",
+      "tip": "Avoid pressing directly on the spine",
+      "videoId": "_-NE094kBak",
+      "when": "Best if you have noticeable muscle knots"
+    },
+    "heat": {
+      "title": "Heat or Ice Therapy",
+      "desc": "Acute pain (within 48 hours): use ice for 15–20 min to reduce inflammation. Chronic tension: use heat to loosen tight muscles.",
+      "tip": "Always wrap ice/heat in a towel to protect skin",
+      "videoId": null,
+      "when": "Use alongside the exercises above for faster relief"
+    }
+  },
+  "faq": {
+    "title": "Still have questions?",
+    "q1": {
+      "q": "How long will it take to get better?",
+      "a": "Muscle-related pain usually improves noticeably within 1–2 weeks with consistent exercises and posture fixes. If there's no improvement after 3–4 weeks, see a doctor."
+    },
+    "q2": {
+      "q": "Can I exercise while it hurts?",
+      "a": "Low-intensity exercise is usually fine — swimming and yoga are great options. Avoid anything that causes your shoulders to hike up toward your ears (like bad push-up form)."
+    },
+    "q3": {
+      "q": "Does sleeping position matter?",
+      "a": "Yes. Side sleepers: place a pillow between knees. Back sleepers: put one under your knees. Avoid sleeping face down — it twists your neck and upper back all night."
+    },
+    "q4": {
+      "q": "Do I need to buy anything?",
+      "a": "Just a tennis ball (or massage ball) and a heat pack or hot water bottle. All the exercises are done without equipment."
+    }
+  },
+  "disclaimer": {
+    "title": "Important",
+    "text": "This page is for informational purposes only and does not constitute medical advice. If your symptoms are severe or persistent, consult a qualified healthcare professional. Individual cases vary — this content cannot replace a professional diagnosis.",
+    "updated": "Based on publicly available medical sources · Last updated: June 2026"
+  },
+  "footer": {
+    "copyright": "© 2026 Shoulder Blade Pain Recovery Guide · For reference only, not medical advice"
+  }
+}

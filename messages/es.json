@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "title": "Guía del Dolor de Omóplato"
+  },
+  "hero": {
+    "eyebrow": "No estás solo en esto",
+    "title": "Dolor entre los omóplatos —",
+    "highlight": "primero veamos qué tan serio es",
+    "description": "El 80% del dolor de espalda alta se puede tratar en casa. Dedica 1 minuto a descartar algo urgente y luego sigue un plan hecho para ti.",
+    "cta": "Verificar Ahora →",
+    "stats": {
+      "pct": "80%",
+      "pctLabel": "se resuelve en casa",
+      "time": "1–2 semanas",
+      "timeLabel": "tiempo típico de recuperación",
+      "exercises": "4 ejercicios",
+      "exercisesLabel": "clave"
+    }
+  },
+  "emergency": {
+    "sectionLabel": "Paso 1",
+    "title": "⚠️ Primero, descarta estas señales de alerta",
+    "subtitle": "Si tienes alguna de las siguientes ahora mismo, busca atención de emergencia de inmediato",
+    "urgent": {
+      "items": [
+        "Presión, tensión u opresión en el pecho",
+        "Falta de aliento o mareos",
+        "Dolor que se irradia al brazo izquierdo, mandíbula o nuca",
+        "Sudoración, náuseas o palpitaciones"
+      ]
+    },
+    "seeDoctor": {
+      "title": "Ve al médico pronto (no urgente)",
+      "items": [
+        "Inicio repentino y severo del dolor",
+        "Entumecimiento o debilidad en brazos o manos",
+        "Sin mejora tras 3–4 semanas de cuidados en casa"
+      ]
+    },
+    "safe": "¿Ninguno de los anteriores? Perfecto — sigue leyendo ↓",
+    "safeBtn": "Continuar al Autodiagnóstico"
+  },
+  "diagnosis": {
+    "sectionLabel": "Paso 2",
+    "title": "¿Cuál describe mejor tu dolor?",
+    "subtitle": "Toca el síntoma que más se ajuste a tu situación",
+    "cause": "Causa probable: ",
+    "symptoms": {
+      "muscle": {
+        "label": "Músculos doloridos y rígidos con nudos notorios",
+        "cause": "Tensión muscular y dolor miofascial",
+        "detail": "¡El más común! El trabajo en escritorio, el teléfono y el estrés lo causan. Se puede tratar en casa."
+      },
+      "posture": {
+        "label": "Peor al sentarse, mejor al moverse",
+        "cause": "Fatiga crónica por mala postura",
+        "detail": "Las correcciones de postura y los estiramientos alivian rápidamente — a veces en pocos días."
+      },
+      "radiating": {
+        "label": "Hormigueo, entumecimiento o dolor en el brazo",
+        "cause": "Posible compresión nerviosa",
+        "detail": "Vale la pena que un médico lo evalúe para descartar problemas cervicales antes de los ejercicios."
+      },
+      "internal": {
+        "label": "Malestar en el pecho o dolor relacionado con comer",
+        "cause": "Posible dolor referido de órganos",
+        "detail": "Puede estar relacionado con reflujo u otras condiciones. Consulta a un médico antes de hacer ejercicios."
+      }
+    }
+  },
+  "causes": {
+    "sectionLabel": "Entendiendo Por Qué",
+    "title": "¿Por qué duele el área del omóplato?",
+    "muscle": {
+      "title": "💪 Tensión Muscular y Dolor Miofascial",
+      "desc": "La causa más común. Horas de trabajo en escritorio o uso del teléfono mantienen los músculos de la espalda alta en tensión constante, formando dolorosos «puntos gatillo»."
+    },
+    "posture": {
+      "title": "🪑 Mala Postura",
+      "desc": "La postura de «cabeza hacia adelante» o los hombros redondeados multiplican el estrés en la columna cervical. Por cada centímetro que la cabeza se inclina, el cuello soporta kilos extra."
+    },
+    "nerve": {
+      "title": "🦴 Compresión Nerviosa / Problemas Espinales",
+      "desc": "Los discos herniados o los espolones óseos en la columna cervical pueden comprimir nervios que irradian dolor hacia el área del omóplato, a menudo acompañado de hormigueo en el brazo."
+    },
+    "referred": {
+      "title": "🫀 Dolor Referido de Órganos (menos común)",
+      "desc": "El reflujo (ERGE), la vesícula biliar o problemas cardíacos a veces causan dolor referido en la espalda. Si hay síntomas digestivos, consulta a un médico primero."
+    }
+  },
+  "recovery": {
+    "sectionLabel": "Paso 3",
+    "title": "4 Ejercicios Clave para Recuperarte en Casa",
+    "subtitle": "Hazlos en orden, 10–15 minutos al día. La mayoría mejora notablemente en 1–2 semanas",
+    "squeeze": {
+      "title": "Apretón de Omóplatos",
+      "desc": "Siéntate erguido y aprieta los omóplatos hacia abajo y hacia adentro — imagina pellizcar un lápiz entre ellos. Mantén 5–6 segundos, repite 10 veces.",
+      "tip": "2–3 series al día",
+      "videoId": "_-NE094kBak",
+      "when": "Bueno para todos — intenta hacerlo cada hora en tu escritorio"
+    },
+    "doorway": {
+      "title": "Estiramiento de Pecho en el Marco",
+      "desc": "Párate en un marco de puerta con los antebrazos apoyados. Inclínate suavemente hacia adelante hasta sentir el estiramiento en el pecho. Corrige los hombros redondeados.",
+      "tip": "Mantén 30 seg, repite 3 veces",
+      "videoId": "5CdQrz-tfi4",
+      "when": "Especialmente útil para hombros redondeados y trabajadores de escritorio"
+    },
+    "tennis": {
+      "title": "Liberación Miofascial con Pelota de Tenis",
+      "desc": "Coloca una pelota de tenis entre tu espalda y la pared, apuntando al músculo junto al omóplato. Encuentra el punto más dolorido y mantén presión suave 30–60 segundos.",
+      "tip": "Evita presionar directamente sobre la columna",
+      "videoId": "_-NE094kBak",
+      "when": "Ideal si tienes nudos musculares notorios"
+    },
+    "heat": {
+      "title": "Terapia de Calor o Hielo",
+      "desc": "Dolor agudo (primeras 48 horas): aplica hielo 15–20 min para reducir inflamación. Tensión crónica: aplica calor para relajar músculos tensos.",
+      "tip": "Siempre envuelve hielo/calor en una toalla",
+      "videoId": null,
+      "when": "Úsalo junto a los ejercicios anteriores para una recuperación más rápida"
+    }
+  },
+  "faq": {
+    "title": "¿Aún tienes preguntas?",
+    "q1": {
+      "q": "¿Cuánto tiempo tardará en mejorar?",
+      "a": "El dolor muscular suele mejorar notablemente en 1–2 semanas con ejercicios consistentes y correcciones de postura. Si no hay mejora tras 3–4 semanas, consulta a un médico."
+    },
+    "q2": {
+      "q": "¿Puedo hacer ejercicio mientras me duele?",
+      "a": "El ejercicio de baja intensidad suele estar bien — la natación y el yoga son excelentes opciones. Evita lo que haga que los hombros suban hacia las orejas."
+    },
+    "q3": {
+      "q": "¿Importa la posición para dormir?",
+      "a": "Sí. De lado: pon una almohada entre las rodillas. Boca arriba: coloca una bajo las rodillas. Evita dormir boca abajo — gira el cuello y la espalda alta toda la noche."
+    },
+    "q4": {
+      "q": "¿Necesito comprar algo?",
+      "a": "Solo una pelota de tenis (o de masaje) y una bolsa de calor o botella de agua caliente. Todos los ejercicios se hacen sin equipamiento."
+    }
+  },
+  "disclaimer": {
+    "title": "Importante",
+    "text": "Esta página es solo para fines informativos y no constituye consejo médico. Si tus síntomas son severos o persistentes, consulta a un profesional de salud calificado. Los casos individuales varían — este contenido no puede reemplazar un diagnóstico profesional.",
+    "updated": "Basado en fuentes médicas públicas · Última actualización: junio 2026"
+  },
+  "footer": {
+    "copyright": "© 2026 Guía del Dolor de Omóplato · Solo para referencia, no constituye consejo médico"
+  }
+}
